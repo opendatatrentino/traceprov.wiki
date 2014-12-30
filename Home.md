@@ -32,6 +32,8 @@ There are a few guidelines we follow to develop TraceProv:
 
 #### Snapshot testing
 
+If you want to try out the bleeding edge version and threaten your program stability while doing so, you can try the snapshot builds.
+
 WARNING: SNAPSHOTS ARE DEVELOPMENT VERSION THAT CAN CHANGE AT ANY TIME, DO NOT USE IT IN PRODUCTION
 
 Snapshots are deployed to sonatype repositories. To use snapshots them in Maven, add this to your pom.xml:
