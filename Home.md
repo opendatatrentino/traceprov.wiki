@@ -25,6 +25,8 @@ TODO put maven example dep and usage example.
 
 ### Contributing
 
+There are a few guidelines we follow to develop TraceProv: 
+
 **name casing**: We follow Google's <a href="http://google-styleguide.googlecode.com/svn/trunk/javaguide.html#s5.3-camel-case">naming coding style</a>. 
 
 **libraries**: When a feature is not satisfactorily covered by vanilla Java 6 we use <a href="https://github.com/google/guava"> Guava library </a>. Code must work in a Java 6 environment.
