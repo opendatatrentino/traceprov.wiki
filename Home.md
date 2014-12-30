@@ -6,8 +6,6 @@ TraceProv is a Java library to model provenance of data from DCAT catalogs, whic
 
 [Usage](Home#usage)
 
-[Testing](Home#testing)
-
 [Contributing](Home#contributing)
 ___________________________
 
