@@ -7,7 +7,7 @@ ___________________________
 
 ### Introduction
 
-TraceProv is a Java library to model provenance of data from DCAT catalogs, which are represented using <a href="http://www.w3.org/TR/vocab-dcat/" target="_blank">DCAT W3C vocabulary</a>. AT present also allows to reference data in sources having table-like formats such as CSV. TraceProv is versioned according to [semantic versioning](http://semver.org/). If you wish to contribute to TraceProv development, see [[Contributing]] page. For other references, see [[Useful links]] page.
+TraceProv is a Java library to model provenance of data from DCAT catalogs, which are represented using <a href="http://www.w3.org/TR/vocab-dcat/" target="_blank">DCAT W3C vocabulary</a>. At present also allows to reference data in sources having table-like formats such as CSV. TraceProv is versioned according to [semantic versioning](http://semver.org/). If you wish to contribute to TraceProv development, see [[Contributing]] page. For other references, see [[Useful links]] page.
 
 ### Usage
 
