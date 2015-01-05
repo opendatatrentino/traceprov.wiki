@@ -11,20 +11,8 @@ _________________________
 
 There are a few guidelines we follow to develop TraceProv: 
 
-**Avoiding boilerplate**: To avoid the indecent amount of boilerplate required by Java we generate immutable implementations from abstract classes using annotations of <a href="http://immutables.org" target="_blank"> immutables.org </a>, so we also follow its idioms. We usually configure _immutables_ by putting these annotations on abstract classes:
-
-```
-// Let's say we want to generate an immutable class named 'MyClass' with field 'String myField'
-// To do it, we just create the following abstract class:
-
-@Value.Immutable(singleton = true)   // creates a of() method
-@Value.Style(get = {"is*", "get*"}, // this one makes bean style getters in the generated immutable objects
-                     init = "set*", // uses bean style setters in the generated Builder
-                     typeAbstract = {"Abstract*"}, typeImmutable = "") // generates class with 'MyClass' name
-public abstract class AbstractMyClass{
-    public abstrct String myField();
-}
-```
+**Avoiding boilerplate**: To avoid the indecent amount of boilerplate required by Java we generate immutable implementations from abstract classes using annotations of <a href="http://immutables.org" target="_blank"> immutables.org </a>, so we also follow its idioms. We usually configure _immutables_ by putting annotations 
+<a href="https://github.com/opendatatrentino/traceprov/blob/master/src/main/java/eu/trentorise/opendata/traceprov/BuilderStyle.java" target="_blank"> @BuilderStyle </a> for big classes and <a href="https://github.com/opendatatrentino/traceprov/blob/master/src/main/java/eu/trentorise/opendata/traceprov/SimpleStyle.java" target="_blank"> @SimpleStyle  </a> for small ones.
 
 Notice that code generation should be done automatically by your IDE when you save the file above and only at compile time, there is no runtime dependency on _immutables.org_. So far we only tested NetBeans 8.0 and the only problem we found is that sometimes Netbeans forgets to notice generated classes have been updated. In this case a _Clean and Build_ solves the issue. When Netbeans is still so stubborn to not refresh classes, the last resort is modifying in some way the _pom.xml_, saving it and then reverting the change, this should do the trick.
 
