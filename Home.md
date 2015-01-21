@@ -21,7 +21,7 @@ TraceProv is available on Maven Central. To use it, put this in the dependencies
 </dependency>   
 ```
 
-In case updates are available, version numbers follows [semantic versioning](http://semver.org/) rules.
+In case updates are available, version numbers follow [semantic versioning](http://semver.org/) rules.
 
 #### The API
 
