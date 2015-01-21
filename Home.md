@@ -52,17 +52,4 @@ Notice string names are usually represented as _Map_&lt;_Locale_,_String_&gt; he
 
 TraceProv uses native Java logging system (JUL). If you have an application which uses SLF4J logging system and want to see TraceProv logs, you can route logging with <a href="http://mvnrepository.com/artifact/org.slf4j/jul-to-slf4j" target="_blank">JUL to SLF4J bridge</a>, just remember <a href="http://stackoverflow.com/questions/9117030/jul-to-slf4j-bridge" target="_blank"> to programmatically install it first. </a>
 
-### Versioning
-
-1) For 0.MINOR.PATCH series, we will increase the MINOR at each change to the api, no matter how small it is.  If we only change the javadoc without changing the api we increase the PATCH.
-
-2) When we reach 1.0.0 we will follow semver.org rules:
-
-Given a version number MAJOR.MINOR.PATCH, increment the:
-
-    MAJOR version when you make incompatible API changes,
-    MINOR version when you add functionality in a backwards-compatible manner, and
-    PATCH version when you make backwards-compatible bug fixes.
-
-Additional labels for pre-release and build metadata are available as extensions to the MAJOR.MINOR.PATCH format.
 
