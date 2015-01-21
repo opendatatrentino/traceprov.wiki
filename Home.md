@@ -39,14 +39,13 @@ If the class has many fields, it will also provide a mutable Builder to create i
 
 ```
 DcatDataset dataset = DcatDataset
-                      .builder()
-                      .putTitle(Locale.ITALIAN, "Impianti di risalita, ViviFiemme 2013")
-                      .setLandingPage("http://dati.trentino.it/dataset/impianti-di-risalita-vivifiemme-2013")
-                      .build();
+                .builder()                
+                .setTitle(Dict.of(Locale.ITALIAN, "Impianti di risalita, ViviFiemme 2013"))
+                .setLandingPage("http://dati.trentino.it/dataset/impianti-di-risalita-vivifiemme-2013")
+                .build();
 
 ```
 Builder is mutable, while dataset object created after build is perfectly immutable. 
-Notice string names are usually represented as _Map_&lt;_Locale_,_String_&gt; hence the _putTitle_ above.
 
 ##### Logging
 
