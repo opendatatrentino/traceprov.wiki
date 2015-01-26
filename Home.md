@@ -2,7 +2,6 @@
 
 [Usage](Home#usage)
 
-[Versioning](Home#versioning)
 ___________________________
 
 ### Introduction
