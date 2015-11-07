@@ -2,6 +2,8 @@ Here we collect useful links aboud DCAT specs and implementations:
 
 ### Dcat specs
 
+For implementation we refer to <a href="https://joinup.ec.europa.eu/system/files/project/dcat-ap_version_1.1.pdf" target="_blank">DCAT AP 1.1 specs</a> 
+
 GeoDCAT drafts are more precise about allowed temporal and spatial  values. See in particular the Annexes:
 
 * <a href="http://joinup.ec.europa.eu/site/dcat_application_profile/GeoDCAT-AP/GeoDCAT-AP_2015-07-13_6th_WG_Draft/" target="_blank">
